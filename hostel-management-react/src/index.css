@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    background-image:
+      linear-gradient(0deg, rgba(43,38,32,0.025) 1px, transparent 1px);
+    background-size: 100% 2.1rem;
+  }
+  h1, h2, h3 {
+    @apply font-serif text-ink;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-[0.18em] uppercase text-inkSoft;
+  }
+  .reg-card {
+    @apply bg-white/70 border border-rule rounded-sm shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm px-4 py-2 text-sm font-medium transition-colors duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-navy text-paper hover:bg-navyDeep;
+  }
+  .btn-brass {
+    @apply btn bg-brass text-white hover:bg-[#a87420];
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-navy border border-rule hover:bg-paperDark;
+  }
+  .btn-danger {
+    @apply btn bg-brick text-white hover:bg-[#943a22];
+  }
+  .field-input {
+    @apply w-full rounded-sm border border-rule bg-white px-3 py-2 text-sm text-ink placeholder:text-inkSoft/60 focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy;
+  }
+  .field-label {
+    @apply block font-mono text-[11px] tracking-[0.12em] uppercase text-inkSoft mb-1;
+  }
+}
